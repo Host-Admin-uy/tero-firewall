@@ -6,7 +6,7 @@ pub mod rules {
     #[sea_orm(table_name = "rules")]
     pub struct Model {
         #[sea_orm(primary_key)]
-        pub id: i32,
+        pub id: u32,
         pub port: u16,
         pub protocol: String,
         pub action: String,

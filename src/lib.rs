@@ -41,7 +41,7 @@ pub enum Command {
         src_ip: Option<String>,
         direction: Direction,
     },
-    DeleteRule { id: i32 },
+    DeleteRule { id: u32 },
 
     SetPolicy { direction: Direction, action: Action },
 

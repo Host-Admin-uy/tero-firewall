@@ -62,7 +62,7 @@ enum CliCommands {
     },
 
     Delete {
-        id: i32
+        id: u32
     },
 
     Default {
