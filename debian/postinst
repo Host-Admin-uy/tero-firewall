@@ -1,0 +1,7 @@
+#!/bin/sh
+# debian/postinst
+mkdir -p /var/lib/tero
+systemctl daemon-reload
+systemctl enable tero
+systemctl start tero
+exit 0

@@ -1,0 +1,15 @@
+[Unit]
+Description=Tero Firewall Daemon
+After=network.target docker.service
+Requires=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/terod
+Restart=always
+User=root
+WorkingDirectory=/var/lib/tero
+Environment=RUST_LOG=info
+
+[Install]
+WantedBy=multi-user.target

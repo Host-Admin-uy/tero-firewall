@@ -1,0 +1,9 @@
+[alias]
+# Alias for Alpine
+build-alpine = "build --release --target x86_64-unknown-linux-musl"
+
+# Alias for Ubuntu/Debian
+build-distro = "build --release --target x86_64-unknown-linux-gnu"
+
+# Alias for all
+build-all = ["build", "--release", "--target", "x86_64-unknown-linux-musl", "--target", "x86_64-unknown-linux-gnu"]
